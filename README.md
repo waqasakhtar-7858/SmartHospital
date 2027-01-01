@@ -7,8 +7,8 @@ Operating Systems project, 5th semester. A C++ console program that shows OS con
 | Member | Part | Files |
 |---|---|---|
 | 1. Waqas | Patients, queue, saved records | common, patientlist, patients, records |
-| 2. Ajad | Doctor threads, semaphore | mysemaphore, doctors |
-| 3. Mushtaba | FCFS and Priority scheduling, report, menu | scheduling, report, main |
+| 2. Asjad | Doctor threads, semaphore | mysemaphore, doctors |
+| 3. Mujtaba | FCFS and Priority scheduling, report, menu | scheduling, report, main |
 | 4. Kashif | Race condition, deadlock, Banker's algorithm | race, deadlock, banker |
 
 ## How to run
